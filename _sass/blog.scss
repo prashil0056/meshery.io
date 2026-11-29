@@ -252,19 +252,21 @@ figcaption {
   }
 }
 
-.mailing-btn {
+.mailing-btn,
+.mailing-row-single {
   .button {
     color: var(--color-on-brand);
-  }
+    background-color: var(--brand-color-primary);
+    text-decoration: none;
 
-  .newsletter-subscribe-btn {
     &:hover {
       color: var(--color-on-brand);
+      background-color: var(--brand-color-secondary);
     }
 
     &:focus-visible {
-      outline: 2px solid var(--color-on-brand);
-      outline-offset: -2px;
+      outline: 3px solid var(--color-on-brand);
+      outline-offset: 3px;
     }
   }
 }
